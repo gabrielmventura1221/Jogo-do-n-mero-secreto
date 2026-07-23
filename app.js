@@ -1,5 +1,5 @@
 let listaDeNumerosSorteados = []
-let numeroMaximoQuePodeSerSorteado = 10
+let numeroMaximoQuePodeSerSorteado = 100
 let numeroSecreto = gerarNumeroAleatorio();
 let tentativas = 1;
 //let titulo = document.querySelector ('h1');
