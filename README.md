@@ -11,7 +11,7 @@
 
 **DESCRIÇÃO**
 
-Projeto desenvolvido para fins didáticos do curso *Lógica da programação*. 
+Projeto desenvolvido para fins didáticos do curso *Lógica da programação* na **Alura**
 O projeto cosiste na construção de um jogo interativo de advinhação de números.
 Jogo está concluído e completeamente funcional, você pode acessá-lo clicando neste link: https://jogodonumerosecreto-kappa-three.vercel.app/
 
