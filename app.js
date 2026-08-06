@@ -50,7 +50,7 @@ function novoJogo (){
 
 function mensagemInicial(){
     exibirTextoNaTela ('h1', 'Jogo do Número Secreto!');
-    exibirTextoNaTela ('p', 'Escolha um número entre 0 e 10');
+    exibirTextoNaTela ('p', 'Escolha um número entre 0 e 20');
 }
 
 
@@ -64,7 +64,7 @@ responsiveVoice.speak(texto, 'Brazilian Portuguese Female', {rate:1.2});
 //função com parâmetros mas, sem retorno
 
 exibirTextoNaTela ('h1', 'Jogo do Número Secreto!');
-exibirTextoNaTela ('p', 'Escolha um número entre 0 e 10');
+exibirTextoNaTela ('p', 'Escolha um número entre 0 e 20');
 
 function gerarNumeroAleatorio (){
     let numeroEscolhido = parseInt(Math.random() * numeroMaximoQuePodeSerSorteado + 1);
