@@ -12,10 +12,10 @@
 **DESCRIÇÃO**
 Projeto desenvolvido para fins didáticos do curso *Lógica da programação*. 
 O projeto cosiste na construção de um jogo interativo de advinhação de números.
-Jogo está concluído e completeamente funcional, você pode acessá-lo clicando neste link: [JOGO DO NÚMERO SECRETO] (https://jogodonumerosecreto-kappa-three.vercel.app/)
+Jogo está concluído e completeamente funcional, você pode acessá-lo clicando neste link: https://jogodonumerosecreto-kappa-three.vercel.app/
 
 **TIME**
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/82beebe4-be51-4464-841c-ffc3cd3f3324" />
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/82beebe4-be51-4464-841c-ffc3cd3f3324" />
 
 
 
