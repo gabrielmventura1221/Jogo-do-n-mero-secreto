@@ -15,6 +15,6 @@ Projeto desenvolvido para fins didáticos do curso *Lógica da programação*.
 O projeto cosiste na construção de um jogo interativo de advinhação de números.
 Jogo está concluído e completeamente funcional, você pode acessá-lo clicando neste link: https://jogodonumerosecreto-kappa-three.vercel.app/
 
-**TIME**
+**DESENVOLVEDOR**
 
 <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/82beebe4-be51-4464-841c-ffc3cd3f3324" />
