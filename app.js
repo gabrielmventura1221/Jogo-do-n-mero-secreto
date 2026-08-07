@@ -49,7 +49,7 @@ function novoJogo (){
 }
 
 function mensagemInicial(){
-    exibirTextoNaTela ('h1', 'Jogo do Número Secreto!');
+    exibirTextoNaTela ('h1', 'Jogo do Número SECRETO!');
     exibirTextoNaTela ('p', 'Escolha um número entre 0 e 20');
 }
 
